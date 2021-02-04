@@ -6,4 +6,4 @@ Recent guides:
 
 Coming soon...
 
-
+![](https://yuexr.github.io/img/wedding.png)
