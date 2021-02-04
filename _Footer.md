@@ -1,1 +1,0 @@
-<img src="https://yuexr.github.io/img/fs/1.png" alt="friendship1"/>
